@@ -1,0 +1,41 @@
+*{
+    font-family: cursive;
+    background-color: #fff7ed;
+}
+
+.title-1{
+    color: #78350f;
+    background-color: #fde68a;
+    text-align: center;
+}
+
+.title{
+    color: #78350f;
+}
+
+.link:hover{
+    background-color: #fed7aa;
+    color: #78350f;
+    justify-items: center;
+    align-items: center;
+}
+
+.anh{
+    justify-items: center;
+    align-items: center;
+}
+.introduce{
+    background-color: #ffffff;
+}
+.body{
+    background-color: #ffffff;;
+}
+
+.footer{
+    background-color: #ffffff;;
+}
+
+.end{
+    background-color: #78350f;
+    text-align: center;
+}
